@@ -19,3 +19,6 @@ This tutorial uses the following files:
 
 # Step 6. _Click_ the Apply button:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-6.png)
+
+# Step 7. _Double-click_ the video layer, _Click_ the analyze forward button, Immediately _Click_ the stop button when the clip does a close-up:
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-7.png)
