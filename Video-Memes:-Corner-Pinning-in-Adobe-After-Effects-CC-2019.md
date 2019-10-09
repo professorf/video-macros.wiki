@@ -33,7 +33,7 @@ Note: You've probably analyzed more frames than you need. Don't worry we'll fix 
 # Step 10. _Expand_ all attributes and _Select_ all frames to the right of the playhead line:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-10.png)
 
-# Step 11. _Click_ the delete key:
+# Step 11. _Click_ the delete key and _Click_ scaling stopwatch:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-11.png)
 
 # Step 12. _Move_ the playhead one frame to the right (control right-arrow):
@@ -41,5 +41,8 @@ Note: You've probably analyzed more frames than you need. Don't worry we'll fix 
 
 # Step 13. _Reset_ the Corner pin effect link, _Reset_ the Transform link
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-13.png)
+
+# Step 14. _Advance_ the playhead a couple of frames (control right-arrow) and _Adjust_ scaling until the picture fits into the frame
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-14.png)
 
 
