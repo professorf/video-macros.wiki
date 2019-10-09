@@ -30,9 +30,16 @@ Note: You've probably analyzed more frames than you need. Don't worry we'll fix 
 # Step 9. _Back up_ (using control left-arrow key) until you get to the last frame before the close-up
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-9.png)
 
-# Step 10. _Expand_ all attributes and _Select_ all frames to the right of the playhead line
+# Step 10. _Expand_ all attributes and _Select_ all frames to the right of the playhead line:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-10.png)
 
+# Step 11. _Click_ the delete key:
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-11.png)
 
+# Step 12. _Move_ the playhead one frame to the right (control right-arrow):
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-12.png)
+
+# Step 13. _Reset_ the Corner pin effect link, _Reset_ the Transform link
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-13.png)
 
 
