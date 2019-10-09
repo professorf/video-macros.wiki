@@ -22,3 +22,17 @@ This tutorial uses the following files:
 
 # Step 7. _Double-click_ the video layer, _Click_ the analyze forward button, Immediately _Click_ the stop button when the clip does a close-up:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-7.png)
+Note: You've probably analyzed more frames than you need. Don't worry we'll fix it soon.
+
+# Step 8. _Click_ the apply button
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-8.png)
+
+# Step 9. _Back up_ (using control left-arrow key) until you get to the last frame before the close-up
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-9.png)
+
+# Step 10. _Expand_ all attributes and _Select_ all frames to the right of the playhead line
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-10.png)
+
+
+
+
