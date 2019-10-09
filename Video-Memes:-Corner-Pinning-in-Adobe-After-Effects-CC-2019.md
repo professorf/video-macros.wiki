@@ -6,7 +6,7 @@ This tutorial uses the following files:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-1.png)
 
 # Step 2. _Import_ the image (not as a composition) and _Drag_ it on top of the movie layer:
-![](https://github.com/professorf/video-macros/raw/master/AE-NB-1.png)
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-2.png)
 
 # Step 3. _Double-click_ on the movie layer, _Click_ the Track Motion button, _Set_ the Track Type to Perspective corner pin:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-3.png)
