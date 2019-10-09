@@ -12,6 +12,10 @@ This tutorial uses the following files:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-3.png)
 
 # Step 4. _Click_ the Edit Target... button, _Click_ the OK button, _Click_ the Apply button:
-![](https://github.com/professorf/video-macros/raw/master/AE-NB-3.png)
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-4.png)
 
-# Step 5. _Double-click_ the video layer, 
+# Step 5. _Double-click_ the video layer, _Click_ the Apply button:
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-5.png)
+
+# Step 6. _Double-click_ the video layer, _Drag_ the four corners onto the target frame cornders, _Click_ the Apply button:
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-6.png)
