@@ -45,4 +45,4 @@ Note: You've probably analyzed more frames than you need. Don't worry we'll fix 
 # Step 14. _Advance_ the playhead a couple of frames (control right-arrow) and _Adjust_ scaling until the picture fits into the frame
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-14.png)
 
-
+You're done! Now export and upload to YouTube.
