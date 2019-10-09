@@ -2,11 +2,16 @@ This tutorial uses the following files:
 * [Nickelback clip (~5 sec)](https://github.com/professorf/video-macros/raw/master/nickelback-photograph-cropped-5.mp4)
 * [McRib picture](https://github.com/professorf/video-macros/raw/master/t-mcdonalds-McRib.jpg)
 
-# Step 1. **Run** After Effects and **Import **the video as a composition
+# Step 1. _Run_ After Effects and _Import_ the video as a composition:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-1.png)
 
-# Step 2. **Import** the image (not as a composition) and drag it on top of the movie layer
+# Step 2. _Import_ the image (not as a composition) and _Drag_ it on top of the movie layer:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-1.png)
 
-# Step 3. **Double-click** on the movie layer, **Click** the Track Motion button, **Set** the Track Type to Perspective corner pin
+# Step 3. _Double-click_ on the movie layer, _Click_ the Track Motion button, _Set_ the Track Type to Perspective corner pin:
 ![](https://github.com/professorf/video-macros/raw/master/AE-NB-3.png)
+
+# Step 4. _Click_ the Edit Target... button, _Click_ the OK button, _Click_ the Apply button:
+![](https://github.com/professorf/video-macros/raw/master/AE-NB-3.png)
+
+# Step 5. _Double-click_ the video layer, 
